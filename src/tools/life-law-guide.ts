@@ -16,7 +16,7 @@ import { easylawConfigured } from "../lib/easylaw-client.js"
 import { aiSearchQuery } from "./chain-law-lookup.js"
 import { directAllKeyword, directEasyBylaw, directMultiLang, LIFE_LAW_LANGS } from "./life-law-direct.js"
 
-export const LIFE_LAW_MCP_URL = "https://open.easylaw.go.kr/mcp"
+export const LIFE_LAW_MCP_URL = "https://open.easylaw.go.kr/easylaw-mcp"
 
 export const searchLifeLawSchema = z.object({
   question: z.string().min(1).describe("생활 속 법률 질문. 이름·연락처 같은 개인정보는 뺀다 (예: '전세 보증금을 집주인이 안 돌려주면 어떻게 하나요?')"),
