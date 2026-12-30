@@ -60,7 +60,7 @@ describe("search_life_law 직접 경로", () => {
     const calls: string[] = []
     vi.stubGlobal("fetch", async (url: string) => {
       calls.push(String(url))
-      if (String(url).startsWith("https://open.easylaw.go.kr/mcp")) {
+      if (String(url).startsWith("https://open.easylaw.go.kr/easylaw-mcp")) {
         return new Response(`data: ${JSON.stringify({ jsonrpc: "2.0", id: 1, result: { structuredContent: { query_used: "임금명세서*", sections: [] }, content: [] } })}\n\n`)
       }
       return String(url).includes("%EC%9E%84%EA%B8%88%EB%AA%85%EC%84%B8%EC%84%9C&") ? ok(ALL) : ok({ totalCount: 0, items: { item: [{}] } })
